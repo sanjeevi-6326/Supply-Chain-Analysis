@@ -1,0 +1,14 @@
+📦 Supply Chain Analysis
+
+I analysed 6 months of inventory and delivery data (simulated) to find stock-outs and slow suppliers.
+
+🔹 Overall fill rate: 96%
+🔹 One supplier caused 92% of lost units
+🔹 Its average lead time: 11.2 days against 7 promised
+🎯 Recommendation: raise reorder points and review the supplier
+
+My takeaway: a good overall number can hide one serious problem.
+
+GitHub: [your repo link]
+
+#SupplyChain #Python #Pandas #DataAnalytics #BTech #AIandDS #LearningInPublic

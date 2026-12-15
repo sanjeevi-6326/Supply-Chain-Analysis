@@ -1,0 +1,5 @@
+supplier,orders,avg_lead_days,max_lead_days,on_time_pct,stockout_days,lost_units
+Coastal,14,11.2,21,28.6,60,645
+Bharat,18,6.7,9,66.7,5,53
+Delta,18,5.7,8,88.9,0,0
+Alpha,18,5.4,7,100.0,0,0

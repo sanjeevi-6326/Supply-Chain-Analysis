@@ -1,0 +1,9 @@
+product,supplier,stockout_days,lost_units,demand,sold,fill_rate_pct
+P3,Coastal,35,440,2610,2170,83.1
+P7,Coastal,25,205,1445,1240,85.8
+P6,Bharat,3,40,3448,3408,98.8
+P2,Bharat,2,13,2409,2396,99.5
+P4,Delta,0,0,1833,1833,100.0
+P1,Alpha,0,0,2030,2030,100.0
+P5,Alpha,0,0,2045,2045,100.0
+P8,Delta,0,0,1671,1671,100.0
